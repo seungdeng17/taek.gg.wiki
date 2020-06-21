@@ -11,7 +11,7 @@ https://kr.api.riotgames.com
 ```
 ```json
 {
-  "id": "UV-e51OskBbXtC3bUdeQRSvRvz87bEYF7u8GJgQ5d3TmZjk", (encryptedSummonerId)
+  "id": "UV-e51OskBbXtC3bUdeQRSvRvz87bEYF7u8GJgQ5d3TmZjk",
   "accountId": "zPin5pSgKbCUPFhB3k8WfD_0CEdY5maWRvVUrmr3KeBqIOmddK1-IkR2",
   "puuid": "F7Kn-ilFWqqDPUpC5ZGLImR_setQW3w7hJzgEHeNPvE41F4_lTp6scm-BGm88IVmoyRARhGRlCaN5g",
   "name": "이걸 또 만드네",
@@ -19,6 +19,9 @@ https://kr.api.riotgames.com
   "revisionDate": 1591418657,
   "summonerLevel": 24
 }
+```
+```
+id: (encryptedSummonerId)
 ```
 
 <br>
