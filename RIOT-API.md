@@ -21,7 +21,8 @@ https://kr.api.riotgames.com
 }
 ```
 ```
-id: (encryptedSummonerId)
+id: {encryptedSummonerId}
+accountId: {encryptedAccountId}
 ```
 
 <br>
@@ -30,7 +31,7 @@ id: (encryptedSummonerId)
 ```
 /lol/league/v4/entries/by-summoner/{encryptedSummonerId}
 ```
-```
+```json
 [
     {
         "leagueId": "3189729d-e1e8-478f-9c63-24d8e333d6c5",
@@ -66,3 +67,37 @@ id: (encryptedSummonerId)
 ```
 
 <br>
+
+- [GET] 게임 기록
+```
+/lol/match/v4/matchlists/by-account/{encryptedAccountId}
+```
+```json
+{
+    "matches": [
+        {
+            "platformId": "KR",
+            "gameId": 4459703212,
+            "champion": 238,
+            "queue": 430,
+            "season": 13,
+            "timestamp": 1592655757540,
+            "role": "SOLO",
+            "lane": "MID"
+        },
+        {
+            "platformId": "KR",
+            "gameId": 4459677091,
+            "champion": 238,
+            "queue": 430,
+            "season": 13,
+            "timestamp": 1592654397431,
+            "role": "DUO_SUPPORT",
+            "lane": "NONE"
+        }
+    ],
+    "startIndex": 0,
+    "endIndex": 100,
+    "totalGames": 126
+}
+```
