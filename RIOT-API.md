@@ -1,14 +1,18 @@
-- 도메인 루트
+### 도메인 루트
 ```
 https://kr.api.riotgames.com
 ```
 
 <br>
 
-- [GET] 소환사 정보
+### [GET] 소환사 정보
 ```
 /lol/summoner/v4/summoners/by-name/{summonerName}
 ```
+
+<details>
+<summary>response</summary>
+
 ```json
 {
   "id": "UV-e51OskBbXtC3bUdeQRSvRvz87bEYF7u8GJgQ5d3TmZjk",
@@ -25,12 +29,18 @@ id: {encryptedSummonerId}
 accountId: {encryptedAccountId}
 ```
 
+</details>
+
 <br>
 
-- [GET] 랭크 정보
+### [GET] 랭크 정보
 ```
 /lol/league/v4/entries/by-summoner/{encryptedSummonerId}
 ```
+
+<details>
+<summary>response</summary>
+
 ```json
 [
     {
@@ -66,12 +76,18 @@ accountId: {encryptedAccountId}
 ]
 ```
 
+</details>
+
 <br>
 
-- [GET] 게임 기록
+### [GET] 게임 기록
 ```
 /lol/match/v4/matchlists/by-account/{encryptedAccountId}
 ```
+
+<details>
+<summary>response</summary>
+
 ```json
 {
     "matches": [
@@ -102,12 +118,18 @@ accountId: {encryptedAccountId}
 }
 ```
 
+</details>
+
 <br>
 
-- 게임 정보
+### 게임 정보
 ```
 /lol/match/v4/matches/{matchId}
 ```
+
+<details>
+<summary>response</summary>
+
 ```json
 {
     "gameId": 4459703212,
@@ -323,3 +345,5 @@ accountId: {encryptedAccountId}
     ]
 }
 ```
+
+</details>
