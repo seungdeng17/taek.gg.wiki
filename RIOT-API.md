@@ -1,4 +1,4 @@
-### 도메인 루트
+## 도메인 루트
 ```
 https://kr.api.riotgames.com
 ```
@@ -122,7 +122,7 @@ accountId: {encryptedAccountId}
 
 <br>
 
-### 게임 정보
+### [GET] 게임 정보
 ```
 /lol/match/v4/matches/{matchId}
 ```
@@ -347,3 +347,5 @@ accountId: {encryptedAccountId}
 ```
 
 </details>
+
+<br>
